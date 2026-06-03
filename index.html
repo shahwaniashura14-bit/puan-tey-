@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Letter for Puan Tey</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&display=swap" 
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- PAGE 1: ENVELOPE -->
+  <section class="screen active" id="intro-screen">
+    <div id="envelope-container">
+      <img src="envelope.png" alt="Envelope" id="envelope" />
+      <p> Letter for You, Puan Tey </p>
+    </div>
+  </section>
+
+
+  <!-- PAGE 2: QUESTION -->
+  <section class="screen" id="question-screen">
+    <div class="card question-card">
+      <h1 class="title">
+        Will you be my date?
+      </h1>
+
+      <img 
+        src="cat_moving_up_down.gif" 
+        alt="Cute cat animation" 
+        class="question-cat"
+      />
+
+      <div class="button-images">
+        <img src="yes.png" alt="Yes" id="yes-btn" class="choice-btn" />
+        <img src="no.png" alt="No" id="no-btn" class="choice-btn" />
+      </div>
+    </div>
+  </section>
+
+
+  <!-- YES PAGE -->
+  <section class="screen" id="yes-screen">
+    <div class="card result-card">
+      <h1 class="title">Yayyy </h1>
+
+      <img src="cat_dance.gif" alt="Dancing cat" class="cat-gif" />
+
+      <p class="message">
+        When can I take you out, cher? ✨
+      </p>
+
+      <button class="main-btn restart-btn">
+        Back
+      </button>
+    </div>
+  </section>
+
+
+  <!-- NO PAGE -->
+  <section class="screen" id="no-screen">
+    <div class="card result-card">
+      <h1 class="title">Aww okay 🥺</h1>
+
+      <img src="cat_crying.gif" alt="Crying cat" class="cat-gif" />
+
+      <p class="message">
+         sniffs 💧
+      </p>
+
+      <button class="main-btn restart-btn">
+        Back
+      </button>
+    </div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
